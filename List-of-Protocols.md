@@ -27,6 +27,7 @@ List all supported parameter settings of each protocol
 # SSH
 
 | Parameter name | Description                                                    | Example value                                           |
+| ----           | ----                                                           | ----                                                    |
 | accounts       | user accounts, each account format: username:password:home:uid | ["root:123456:/root:0", "user1:pass1234:/home/user1:1"] |
 | prompt         | shell prompt string                                            | "$ "                                                    |
 | server_version | ssh server version string                                      | "SSH-2.0-OpenSSH_7.4"                                   |
